@@ -29,11 +29,12 @@ if st.button("Make my plan"):
         # Put the plan in a table (DataFrame)
         plan = pd.DataFrame({
             "Subject": subjects,
-            "Hours per day": [round(per_subject, 2)] * len(subjects),
+            "Hours per day": [per_subject] * len(subjects),
         })
 
         st.subheader("Your plan")
-        st.table(plan.set_index("Subject"))
+        # Show hours with 1 decimal, e.g. 1.0
+        st.table(plan.set_index("Subject").style.format("{:.1f}"))
 
         # Bar chart of the same data
         st.bar_chart(plan.set_index("Subject"))
