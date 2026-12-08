@@ -10,7 +10,7 @@ if name:
     st.write(f"Hello, {name}! Let's plan your study time. 👋")
 
 # Slider: study hours per day (1 to 8)
-hours = st.slider("Study hours per day", min_value=1, max_value=8, value=2)
+hours = st.slider("Study hours per day", min_value=1, max_value=10, value=2)
 
 # Multiselect: choose the subjects
 subjects = st.multiselect(
