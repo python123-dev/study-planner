@@ -26,6 +26,34 @@ streamlit run app.py
 
 The app opens at http://localhost:8501. Press `Ctrl+C` in the terminal to stop.
 
+## Docker
+
+Install and start Docker Desktop, then run these in the project folder:
+
+```bash
+# Build the image
+docker build -t study-planner .
+
+# Run it
+docker run --rm -p 8501:8501 study-planner
+```
+
+Open http://localhost:8501. Press `Ctrl+C` to stop.
+
+To use a different port inside the container, set `PORT` and map the same port:
+
+```bash
+docker run --rm -e PORT=9000 -p 9000:9000 study-planner
+```
+
+## Deploy to Render
+
+1. Push this project to GitHub.
+2. Go to https://render.com, then click **New** > **Web Service** and pick
+   your repository.
+3. Choose **Docker** as the runtime (language).
+4. Click **Deploy**. When the build finishes, Render shows your public link.
+
 ## Deploy (Streamlit Community Cloud, free)
 
 1. Push this project to a public GitHub repository.

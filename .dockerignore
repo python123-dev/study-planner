@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+
+# Git
+.git/
+
+# Secrets
+.streamlit/secrets.toml
+**/.env
+**/.env.*
